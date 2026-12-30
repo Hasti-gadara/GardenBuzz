@@ -101,8 +101,6 @@ Garden-Buzz/
 
 #### 📸 Screenshots
 
-Here are some screenshots of the Garden Buzz application.
-
 ### 🏠 Home Page
 ![Home Page](screenshots/home.png)
 ![Home Page](screenshots/home2.png)
