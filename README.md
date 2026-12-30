@@ -105,18 +105,19 @@ Here are some screenshots of the Garden Buzz application.
 
 ### 🏠 Home Page
 ![Home Page](screenshots/home.png)
+![Home Page](screenshots/home2.png)
 
 ### 🌿 Plant Marketplace
 ![Plant Marketplace](screenshots/plants.png)
 
-### 🛒 Product Details
-![Product Details](screenshots/product-details.png)
+### 🛒 Product add to cart Details
+![Product Details](screenshots/add_to_cart.png)
 
-### 🤖 AI Plant Identification
-![AI Plant Identification](screenshots/plant-identification.png)
+### 🌱 Plant Details
+![AI Plant Identification](screenshots/plants_details.png)
 
-### 🔔 Plant Care Reminders
-![Plant Care Reminders](screenshots/plant-reminders.png)
+### 👨‍🌾 Gardener hiring
+![Plant Care Reminders](screenshots/gardener.png)
 
 ## 👩‍💻 Author
 
